@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Student Management System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>Student MS</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/dashboard" class="active">Home</a></li>
+                <li><a href="/students">Student Records</a></li>
+                <li><a href="/add-student">Add Student</a></li>
+                <li><a href="/logout" class="logout">Logout</a></li>
+            </ul>
+        </nav>
+        <div class="main-content">
+            <div class="header">
+                <h1>Welcome to Dashboard</h1>
+            </div>
+            <div class="content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 id="total-students" data-target="0">0</h3>
+                        <p>Total Students</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-courses" data-target="4">0</h3>
+                        <p>Total Courses</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-results" data-target="85">0</h3>
+                        <p>Average Result (%)</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Quick Actions</h3>
+                        <a href="/add-student" class="btn">Add New Student</a>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <h2>Student Performance Overview</h2>
+                    <canvas id="performance-chart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

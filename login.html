@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Login</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <canvas id="neural-canvas"></canvas>
+    <div class="login-container">
+        <div class="illustration-side">
+            <div class="illustration-content">
+                <div class="floating-icons">
+                    <div class="icon icon-1">📚</div>
+                    <div class="icon icon-2">🎓</div>
+                    <div class="icon icon-3">💡</div>
+                    <div class="icon icon-4">🖥️</div>
+                </div>
+                <h1>Student Management System</h1>
+                <p>Manage your students, courses, and performance with ease</p>
+                <div class="robot-mini">
+                    <div class="robot-head">
+                        <div class="robot-eye left"></div>
+                        <div class="robot-eye right"></div>
+                        <div class="robot-mouth"></div>
+                    </div>
+                    <div class="robot-body"></div>
+                    <div class="robot-wave"></div>
+                </div>
+            </div>
+        </div>
+        <div class="form-side">
+            <div class="login-box">
+                <h2>Welcome Back</h2>
+                <p class="subtext">Please sign in to continue</p>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Username / Student ID</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <button type="submit" class="btn">Sign In</button>
+                </form>
+                <p id="errorMessage" class="error-message"></p>
+                <p class="hint">Default: admin / admin123</p>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/login.js"></script>
+</body>
+</html>
